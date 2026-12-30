@@ -1,3 +1,4 @@
 .vercel
 dashboard/.next/
 dashboard/node_modules/
+out/

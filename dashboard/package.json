@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
-    "start": "next start"
+    "start": "bunx serve out"
   },
   "dependencies": {
     "@policyengine/ui-kit": "^0.9.0",
